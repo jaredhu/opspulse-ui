@@ -1,0 +1,10 @@
+// 通用组件导出
+export { default as PageHeader } from './PageHeader.vue'
+export { default as MonacoEditor } from './MonacoEditor.vue'
+export { default as ButtonIcon } from './ButtonIcon.vue'
+export { default as ThemeSchemaSwitch } from './ThemeSchemaSwitch.vue'
+export { default as ReloadButton } from './ReloadButton.vue'
+export { default as MenuToggler } from './MenuToggler.vue'
+export { default as LangSwitch } from './LangSwitch.vue'
+export { default as FullScreen } from './FullScreen.vue'
+export { default as ExceptionBase } from './ExceptionBase.vue'
